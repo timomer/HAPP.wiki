@@ -11,7 +11,9 @@ Nightscout integration is provided by [NSClient](https://github.com/nightscout/N
 * Carb and Bolus Treatments
 
 ### _Data received from Nightscout_
-* CGM Readings Note: To accept CGM readings from Nightscout HAPP setting 'CGM Source' must be set to 'Nightscout (NSClient)'
+* CGM Readings 
+* _Note: To accept CGM readings from Nightscout HAPP setting 'CGM Source' must be set to 'Nightscout (NSClient)'_
+* _Note: Getting CGM readings from Nightscout requires an active Internet connection. To use HAPP fully offline you must get your CGM readings direct from xDrip / xDrip+_
 
 ### _Other info_
 * As of Nov 2016, Dev branch of Nightscout must be used to support NSClient
