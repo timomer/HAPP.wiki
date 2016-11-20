@@ -21,6 +21,7 @@ Nightscout integration is provided by NSClient, NSClient is another Android app 
 ### _Data sent to Nightscout from HAPP_
 * Temp Basal adjustments
 * Carb and Bolus Treatments
+* _Note: Enable the required settings in 'Settings' > 'Interactions' > 'Nightscout via NS Client'_
 
 ### _Data received from Nightscout_
 * CGM Readings 
