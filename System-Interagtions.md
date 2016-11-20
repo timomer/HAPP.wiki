@@ -18,4 +18,5 @@ Nightscout integration is provided by [NSClient](https://github.com/nightscout/N
 ### _Other info_
 * As of Nov 2016, Dev branch of Nightscout must be used to support NSClient
 * Please be sure that NSClient can connect to your Nightscout instance before troubleshooting with HAPP
+* There are plans to sync more profile data with Nightscout, changes are being made to HAPP to support the more flexible profile options from Nightscout (now complete) and sync code needs to be written (not started). There is currently no ETA for this. 
 * [Support for NSClient](https://gitter.im/nightscout/NSClient-Android)
