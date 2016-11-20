@@ -15,8 +15,8 @@ Let's run over the key App Settings that can be accessed by Menu > Settings...
 
 ### _Limits_
 This allows the user to set personal limits on regards what the app can suggest
-* Max Basal - Max U/hr a TBR / Extended Bolus can be set to. Note: There is also a hard coded limit.
-* Max Basal IOB - Max amount of non-bolus IOB OpenAPS can deliver. Note: There is also a hard coded limit.
+* Max Basal - Max U/hr a TBR / Extended Bolus can be set to. Note: There is also a [[hard coded limit|System-Safety-Checks-and-Limits]].
+* Max Basal IOB - Max amount of non-bolus IOB OpenAPS can deliver. Note: There is also a [[hard coded limit|System-Safety-Checks-and-Limits]].
 
 ### _Patient Preferences_
 * DIA - Duration of Insulin Action
@@ -27,7 +27,7 @@ Your 24-h Insulin Sensitivity Factor and Carbohydrate Ratio. Profile Editor deta
 
 ## Pump Settings
 * Pump - Pump that you are using. Its is important to pick the correct pump so that TBR / Extended Bolus are correctly suggested based on your pump model.
-* Max Bolus - Max allowed Bolus that can be delivered. Note: There is also a hard coded limit.
+* Max Bolus - Max allowed Bolus that can be delivered. Note: There is also a [[hard coded limit|System-Safety-Checks-and-Limits]].
 * Pump Basal - Your 24-hour Background Basal set on your pump. Profile Editor details.
 
 ## Notifications
