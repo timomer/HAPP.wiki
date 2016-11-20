@@ -1,4 +1,4 @@
-HAPP has is designed to allow possible integrate with multiple systems. 
+HAPP is designed to allow possible integrate with multiple systems. If you wish to sync data to a system not listed here please open a support ticket with details. 
 
 ## xDrip / xDrip+
 
