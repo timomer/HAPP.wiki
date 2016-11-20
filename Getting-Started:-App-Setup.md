@@ -3,7 +3,7 @@ It's important to note that the app has no predefined values set, you as the pat
 Let's run over the key App Settings that can be accessed by Menu > Settings...
 ## Acceptable BG Range
 * Your target range for Blood Glucose, note that this should be tighter than your CGM alarm range to give the APS system time to adjust your Insulin Rate to fix High and Low blood sugars. 
-* CGM Source - where to get your CGM data, please be sure to configure the source app correctly
+* CGM Source - where to get your CGM data, please be sure to configure the [[source app|System-Interagtions]] correctly
 
 ## APS Settings
 ### _APS Mode_
