@@ -54,3 +54,8 @@ From HAPP the following must be set in 'Settings' > 'Integrations' > 'Insulin Tr
 * Insulin Treatments App - the app you wish to Integrate with, this will list supported apps installed on the phone
 * Send Temp Basal - allow Temp Basals and Extended Bolus to be sent
 * Send Bolus - for safety reasons this must be enabled along with [['BOLUS_ALLOWED' UserPref|System-Safety-Checks-and-Limits#userprefs]] in HAPPs Source Code and compiled by the user. It is recommended that Bolus are manually actioned. 
+
+### _Notes_
+As of Nov 2016 there are no Pump Drivers in use, the following have been created but are not ready for use...
+* [Pump Driver Example](https://github.com/timomer/Pump_Driver_Example) - Example Pump Driver app, please note this is currently out of date and best avoided
+* [RoundTrip2](https://github.com/timomer/Roundtrip2) - In the works Pump Driver that support OpenAPS compatible Medtronic pumps. This has the most recent integration code for HAPP communication. 
