@@ -3,7 +3,7 @@ HAPP is designed to allow possible integrate with multiple systems. If you wish 
 Any integration with HAPP must be set by the user, HAPP will never allow remote control from another system for safety reasons. 
 
 ## xDrip / xDrip+
-<to be writtrn>
+to be written
 
 
 
