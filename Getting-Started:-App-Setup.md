@@ -36,7 +36,7 @@ Your 24-h Insulin Sensitivity Factor and Carbohydrate Ratio. Profile Editor deta
 * Debug Notification - Displays a notification with APS Result
 
 ## Integration
-* See Integrations Page for details
+* See [[Integrations Page|System-Interagtions]] for details
 
 ## Misc
 * Precision Rounding - Round to two decimal places where applicable. Useful when working with patients that have very low insulin requirements. 
