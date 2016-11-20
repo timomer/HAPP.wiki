@@ -3,4 +3,4 @@ Getting Started:
 * [[App-Setup|Getting-Started:-App-Setup]]
 
 Misc info:
-[[Safety Checks and Limits|System-Safety-Checks-and-Limits]].
+* [[Safety Checks and Limits|System-Safety-Checks-and-Limits]].
