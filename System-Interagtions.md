@@ -1,6 +1,9 @@
 HAPP has is designed to allow possible integrate with multiple systems. 
 
-## Nightscout (via NSClient)
+## xDrip / xDrip+
+
+
+## Nightscout (via [NSClient](https://github.com/nightscout/NSClient-Android))
 Nightscout integration is provided by [NSClient](https://github.com/nightscout/NSClient-Android), NSClient is another Android app installed on the same phone as HAPP and handles all the processes to read and write data to Nightscout. HAPP talks to NSClient not direct to Nightscout.
 
 ### _Data sent to Nightscout from HAPP_
