@@ -1,0 +1,16 @@
+HAPP has is designed to allow possible integrate with multiple systems. 
+
+## Nightscout (via NSClient)
+Nightscout integration is provided by [NSClient](https://github.com/nightscout/NSClient-Android), NSClient is another Android app installed on the same phone as HAPP and handles all the processes to read and write data to Nightscout. HAPP talks to NSClient not direct to Nightscout.
+
+### _Data sent to Nightscout from HAPP_
+* Temp Basal adjustments
+* Carb and Bolus Treatments
+
+### _Data received from Nightscout_
+* CGM Readings Note: To accept CGM readings from Nightscout HAPP setting 'CGM Source' must be set to 'Nightscout (NSClient)'
+
+### _Other info_
+* As of Nov 2016, Dev branch of Nightscout must be used to support NSClient
+* Please be sure that NSClient can connect to your Nightscout instance before troubleshooting with HAPP
+* [Support for NSClient](https://gitter.im/nightscout/NSClient-Android)
