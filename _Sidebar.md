@@ -3,6 +3,6 @@ Getting Started:
 * [[App-Setup|Getting-Started:-App-Setup]]
 
 Misc info:
-* [[Interagtions|System-Interagtions]]
+* [[Integrations|System-Integrations]]
 * [[Safety Checks & Limits|System-Safety-Checks-and-Limits]]
-* [[How you can help?|How-you-can-help%3F]]
+* [[How you can help?|How-you-can-help?]]
