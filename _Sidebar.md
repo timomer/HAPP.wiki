@@ -4,4 +4,5 @@ Getting Started:
 
 Misc info:
 * [[Interagtions|System-Interagtions]]
-* [[Safety Checks & Limits|System-Safety-Checks-and-Limits]].
+* [[Safety Checks & Limits|System-Safety-Checks-and-Limits]]
+* [[How you can help?|How-you-can-help%3F]]
