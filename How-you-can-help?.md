@@ -1,5 +1,7 @@
 ## Bug Reports
-Please log any Bugs in [GitHub Issues page](https://github.com/timomer/HAPP/issues), please avoid doing so in the Gitter chat group as it's difficult to track and monitor issues from there. When logging issues it is helpful to get screen grabs of the issue if possible and also the text from _Menu > View LogCat_ and _Menu > Debug > Info_
+Please log any Bugs in [GitHub Issues page](https://github.com/timomer/HAPP/issues), please avoid doing so in the Gitter chat group as it's difficult to track and monitor issues from there. When logging issues it is helpful to get screen grabs of the issue if possible and also the text from 
+* _Menu > View LogCat_
+* _Menu > Debug > Info_
 
 ## Feature Requests
 As with Bugs, please log Feature Requests in [GitHub Issues page](https://github.com/timomer/HAPP/issues), please avoid doing so in the Gitter chat group as it's difficult to track and monitor requests from there.
