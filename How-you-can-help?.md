@@ -9,6 +9,7 @@ Please be clear regarding the expected behavior you would like and reasons why t
 HAPP has two core resource files with strings for translation
 * res > values > strings.xml
 * res > values > arrays.xml (Do not modify the Value section of an Array!)
+
 The best process is to make a Pull Request and modify these files, Android Studio has a Translations Editor that should be helpful - but I have never used this. This appears to be a good [article](https://developer.android.com/studio/write/translations-editor.html) to get you started. 
 
 ## Gitter Support
