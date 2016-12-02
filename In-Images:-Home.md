@@ -1,5 +1,6 @@
 ## Main Screen
-![Home Activity](xx)
+![Home Activity](https://github.com/timomer/HAPP/blob/master/images/front_page.png)
+
 1. Current Active Basal, Temporary Basal Rate (TBR) or Extended Bolus 
 2. Bolus Wizard and Manual Treatment Entry 
 3. Last CGM reading, Last APS Predicted Results and Current Insulin On Board (IOB) and Carbs on Board (COB)
@@ -7,6 +8,10 @@
 5. CGM Readings with APS Eventual and Snooze BGs
 
 ## Dashboard and charts
-![Home Activity with charts](xx)
+![Home Activity with charts](https://github.com/timomer/HAPP/blob/master/images/aps_dash.png)
+![Home Activity with charts](https://github.com/timomer/HAPP/blob/master/images/chart_iob_vs_cob.png)
+![Home Activity with charts](https://github.com/timomer/HAPP/blob/master/images/chart_iob_vs_cob_bar.png)
+![Home Activity with charts](https://github.com/timomer/HAPP/blob/master/images/chart_tbr_vs_basal.png)
+
 1. APS Result - Displays the result of the last APS run, note that this is the raw output of the APS Algorithm, blood glucose are always displayed in mgdl
 2. 
