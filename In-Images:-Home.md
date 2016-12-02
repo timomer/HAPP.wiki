@@ -7,7 +7,7 @@
 4. Swipe left to access other information / charts (see below)
 5. CGM Readings with APS Eventual and Snooze BGs
 
-## Dashboard and charts
+## Dashboard and Charts
 ![Home Activity with charts](https://github.com/timomer/HAPP/blob/master/images/aps_dash.png)
 ![Home Activity with charts](https://github.com/timomer/HAPP/blob/master/images/chart_iob_vs_cob.png)
 ![Home Activity with charts](https://github.com/timomer/HAPP/blob/master/images/chart_iob_vs_cob_bar.png)
