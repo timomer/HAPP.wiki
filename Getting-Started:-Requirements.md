@@ -9,5 +9,5 @@ Required Technology...
 * Continues Glucose Monitor (CGM) data source...
  * A: From xDrip \ xDrip+ app with "Broadcast Locally" enabled 
  * B: From Nightscout via NSClient Android App *note this does not allow full offline support
-* Optional: Android Wear watch for notifications, App interactions, and xDrip Watch Face **highly recommended**
+* Optional: Android Wear watch for notifications, App interactions, and xDrip Watch Face. **highly recommended**
 
