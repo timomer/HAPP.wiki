@@ -30,5 +30,5 @@ Limits set in Code that cannot be changed.
 # Misc Limits
 ## _UserPrefs_
 The [UserPrefs](https://github.com/timomer/HAPP/blob/master/app/src/main/java/com/hypodiabetic/happ/UserPrefs.java) file holds hard coded per user limits that can only be changed by manually compiling the app yourself.
-* BOLUS_ALLOWED - If True, HAPP will allow sending Bolus requests to Insulin Integration App. Default: False
-* APS_TEST_BUTTON - If True, Shows the Test button on APS Dash, used for debugging
+* `BOLUS_ALLOWED` - If True, HAPP will allow sending Bolus requests to Insulin Integration App. Default: False
+* `APS_TEST_BUTTON` - If True, Shows the Test button on APS Dash, used for debugging
