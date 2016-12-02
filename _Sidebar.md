@@ -6,3 +6,6 @@ Misc info:
 * [[Integrations|System-Integrations]]
 * [[Safety Checks & Limits|System-Safety-Checks-and-Limits]]
 * [[How you can help?|How-you-can-help?]]
+
+In Images:
+* [[Home Screen|In-Images:-Home]]
