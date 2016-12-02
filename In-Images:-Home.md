@@ -4,7 +4,7 @@
 1. Current Active Basal, Temporary Basal Rate (TBR) or Extended Bolus 
 2. Bolus Wizard and Manual Treatment Entry 
 3. Last CGM reading, Last APS Predicted Results and Current Insulin On Board (IOB) and Carbs on Board (COB)
-4. Swipe left to access other information / charts
+4. Swipe left to access other information / charts (see below)
 5. CGM Readings with APS Eventual and Snooze BGs
 
 ## Dashboard and charts
