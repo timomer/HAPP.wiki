@@ -7,8 +7,8 @@ Let's run over the key App Settings that can be accessed by Menu > Settings...
 
 ## APS Settings
 ### _APS Mode_
-* Closed Loop - TBR / Extended Bolus suggestions are provided as notifications for the patient to knowledge and action
-* Open Loop - TBR / Extended Bolus are automatically accepted by the system and sent to the connected Insulin Integration App
+* Open Loop - TBR / Extended Bolus suggestions are provided as notifications for the patient to aknowledge and action
+* Closed Loop - TBR / Extended Bolus are automatically accepted by the system and sent to the connected Insulin Integration App
 
 * APS Algorithm - current Algorithm being used, this can be changed at any time
 * APS Loop Time - when APS Algorithm is run, this is helpful when in Open Loop to not overburden the patient with too many notifications. It's important to note that if there is no suggested alteration from the APS Algorithm the user will not get a notification.
